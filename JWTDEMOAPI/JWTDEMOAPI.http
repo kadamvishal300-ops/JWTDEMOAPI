@@ -1,0 +1,11 @@
+@JWTDEMOAPI_HostAddress = http://localhost:5002
+
+GET {{JWTDEMOAPI_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{JWTDEMOAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

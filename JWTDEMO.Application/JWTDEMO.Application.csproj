@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="BCrypt.Net-Next" Version="4.2.0" />
+    <PackageReference Include="LiteBus" Version="8.4.0" />
+    <PackageReference Include="LiteBus.Commands.Abstractions" Version="8.4.0" />
+    <PackageReference Include="LiteBus.Extensions.Microsoft.DependencyInjection" Version="8.4.0" />
+    <PackageReference Include="LiteBus.Queries" Version="8.4.0" />
+    <PackageReference Include="LiteBus.Runtime.Abstractions" Version="8.4.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\JWTDEMO.Domain\JWTDEMO.Domain.csproj" />
+  </ItemGroup>
+
+</Project>

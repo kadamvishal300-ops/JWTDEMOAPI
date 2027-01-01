@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="JWTDEMO.Application/JWTDEMO.Application.csproj" />
+  <Project Path="JWTDEMO.Domain/JWTDEMO.Domain.csproj" />
+  <Project Path="JWTDEMO.Infrastructure/JWTDEMO.Infrastructure.csproj" />
+  <Project Path="JWTDEMOAPI/JWTDEMO.API.csproj" />
+</Solution>
